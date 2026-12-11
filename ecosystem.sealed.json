@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-cybersecurity-analytics-engine",
+  "iv": "l5MMAf_4KcDAuzmD",
+  "authTag": "kBvP7REDTKgMp0psbIEwEA",
+  "ciphertext": "aGp78mI2hT4QJZDYuNtCaCr75OOZDpVg1ycvjT-3iOPo7QlhFBx4jlTldyU2GmZT7hrFx1uHu42YTPuSGtVqTkmdi_TqEem9zSivHcHDEgDODxH1-sutr-ZRriWhGdwVXBQ7iA-lw8tFDVCMZP76xV7m_sQPCnkfVKJ5sVFQb-hQA9EPBUA8dVeCJ_sFBd5rhcm7bf7zu9gbIIlQMyxC9nONDqSLgQ1AVxqX9H_vtQB7rwvOJtQIT-XaV3ukUXRtmumnsIA_1H4Fgtmnd1JbrLNdk0WlJNL6RjZn7ezWqpBMEZic_JBE0PfLyAfPi8wlE8ydxbuEU38QS3jgvIrjHt3MqLYadKOH4TfYC7ZTL72z5-D4jOGQpaMae9ianifPsMeuEcXUMvrU8d26pApqPfjfGktrz61YS2lrK06vojiehqzciu1shmbYxKdtVzntxoih7o-1JT4KqaRcdJJY1V5seTHiJHe5L92r81EHbEgwQ0qA89UUc2_73N1SJZfWLJnmPzHAY2gtRXWJGztuLpMVKSFJBIpLrEguJX8mV41Y12wFBLBBS1p-DnsC0cU9llZqlDdZqTKTgd-YVDZCebR0rwZj9RzzCu14JpSc9MFkiS0F6ZcQsq6QnXXX40sxKkmExnyoerFL67WgvRLm9ww-Mi1_OFd-ykqulQCHqv-bBe7mrXu2EAGBa7SkbFTHI5XrQPZqBtpdPVRT1sbE3oNH5QuFosM0S9YPv8I55lFpksVpR_fCg44qKkEW4ZsrxQ3IijK4USXSZrzUrjffphgV1rV0CCauqSUIsg",
+  "encryptedAt": "2026-12-11T05:56:34.591Z"
+}
